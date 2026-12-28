@@ -8,7 +8,7 @@ const handleFlyIn = (element: HTMLElement) => {
   }
 };
 
-const onUncovered: IntersectionObserverCallback = (entries, observer) => {
+const onUncovered: IntersectionObserverCallback = (entries) => {
   for (let entry of entries) {
     if (entry.target instanceof HTMLElement) {
       entry.target.tagName;

@@ -21,7 +21,7 @@ const breakpoints = {
 const getBackgroundImages = async () => {
   if (background) {
     const images = await Promise.all(
-      Object.entries(breakpoints).map(async ([key, breakpoint]) => {
+      Object.entries(breakpoints).map(async ([, breakpoint]) => {
         return await getImage({
           src: background,
           width: breakpoint,
