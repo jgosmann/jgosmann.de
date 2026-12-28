@@ -1,5 +1,5 @@
 ---
-import { getCollection } from "astro:content";
+import { getCollection, render } from "astro:content";
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import AboutSection from "../components/AboutSection.astro";
@@ -13,7 +13,7 @@ const aboutSections = await getCollection("about");
 const renderedAboutSections = await Promise.all(
   aboutSections.map(async (section) => ({
     data: section.data,
-    rendered: await section.render(),
+    rendered: await render(section),
   })),
 );
 
@@ -21,7 +21,7 @@ const projects = await getCollection("projects");
 const renderedProjects = await Promise.all(
   projects.map(async (project) => ({
     data: project.data,
-    rendered: await project.render(),
+    rendered: await render(project),
   })),
 );
 
@@ -29,7 +29,7 @@ const publications = await getCollection("publications");
 const renderedPublications = await Promise.all(
   publications.map(async (publication) => ({
     data: publication.data,
-    rendered: await publication.render(),
+    rendered: await render(publication),
   })),
 );
 ---

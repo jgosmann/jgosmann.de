@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "astro": "^5.18.2",
+    "astro": "^7.5.3",
     "flag-icons": "^7.10.0",
     "normalize.css": "^8.0.1",
     "sass": "^1.109.0",
